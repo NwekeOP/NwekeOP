@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Nweke Obinna Peters 👋
 
-<!--
-**NwekeOP/NwekeOP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## ICT Support & Network Operations Specialist
 
-Here are some ideas to get you started:
+Welcome to my GitHub portfolio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an ICT professional with over 13 years of experience in the Nigerian Air Force, specializing in ICT infrastructure, network support, wireless networking, communications systems, and technical troubleshooting.
+
+### Professional Certifications
+
+- Cisco CCNA
+- CompTIA Network+
+- Fullstack JS Dev
+- Google Cybersecurity Professional Certificate (In Progress)
+
+### Awards
+
+🏆 Best ICT Airman – Commander Recognition
+
+🏆 Best Graduating Student – Air Force Institute of Technology (AFIT) Military ICT Course
+
+### Technical Skills
+
+- Network Troubleshooting
+- VLANs
+- TCP/IP
+- IP Addressing & Subnetting
+- Wireless Networking
+- ICT Infrastructure
+- CCTV Systems
+- Radio Communications
+- Technical Support
+- Cybersecurity Fundamentals
+
+### Currently Learning
+
+- CompTIA Security+
+- Python for Cybersecurity
+- SOC Operations
+- SIEM
+- Incident Response
+
+### Career Goal
+
+To transition into ICT Infrastructure and Cybersecurity roles in Australia while continuously improving my technical expertise.
